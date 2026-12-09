@@ -1,0 +1,181 @@
+po_id,vendor,po_quantity,po_unit_price,po_amount
+PO-0001,Northstar Supplies,70,145.57,10189.9
+PO-0002,Apex Components,36,227.76,8199.36
+PO-0003,Bluewave Logistics,27,150.49,4063.23
+PO-0004,Cedar Office Systems,24,94.91,2277.84
+PO-0005,Vertex Packaging,74,139.42,10317.08
+PO-0006,Northstar Supplies,61,56.9,3470.9
+PO-0007,Apex Components,55,66.58,3661.9
+PO-0008,Bluewave Logistics,43,20.0,860.0
+PO-0009,Cedar Office Systems,9,90.95,818.55
+PO-0010,Vertex Packaging,13,11.74,152.62
+PO-0011,Northstar Supplies,75,202.48,15186.0
+PO-0012,Apex Components,62,12.98,804.76
+PO-0013,Bluewave Logistics,14,112.54,1575.56
+PO-0014,Cedar Office Systems,42,105.08,4413.36
+PO-0015,Vertex Packaging,69,235.51,16250.19
+PO-0016,Vertex Packaging,10,79.82,798.2
+PO-0017,Apex Components,22,105.65,2324.3
+PO-0018,Bluewave Logistics,74,58.71,4344.54
+PO-0019,Cedar Office Systems,39,67.91,2648.49
+PO-0020,Vertex Packaging,23,202.77,4663.71
+PO-0021,Northstar Supplies,41,203.63,8348.83
+PO-0022,Apex Components,67,72.45,4854.15
+PO-0023,Bluewave Logistics,26,138.12,3591.12
+PO-0024,Cedar Office Systems,27,180.27,4867.29
+PO-0025,Vertex Packaging,64,211.87,13559.68
+PO-0026,Northstar Supplies,55,193.11,10621.05
+PO-0027,Apex Components,8,175.63,1405.04
+PO-0028,Apex Components,43,192.96,8297.28
+PO-0029,Cedar Office Systems,7,244.68,1712.76
+PO-0030,Vertex Packaging,19,138.29,2627.51
+PO-0031,Northstar Supplies,39,170.44,6647.16
+PO-0032,Apex Components,52,179.34,9325.68
+PO-0033,Bluewave Logistics,46,26.46,1217.16
+PO-0034,Cedar Office Systems,11,80.46,885.06
+PO-0035,Vertex Packaging,79,188.76,14912.04
+PO-0036,Northstar Supplies,14,122.38,1713.32
+PO-0037,Apex Components,59,105.57,6228.63
+PO-0038,Bluewave Logistics,16,55.64,890.24
+PO-0039,Cedar Office Systems,39,104.98,4094.22
+PO-0040,Cedar Office Systems,61,214.23,13068.03
+PO-0041,Northstar Supplies,74,120.39,8908.86
+PO-0042,Apex Components,58,146.98,8524.84
+PO-0043,Bluewave Logistics,74,182.25,13486.5
+PO-0044,Cedar Office Systems,79,110.86,8757.94
+PO-0045,Vertex Packaging,62,214.08,13272.96
+PO-0046,Northstar Supplies,34,160.34,5451.56
+PO-0047,Apex Components,51,46.79,2386.29
+PO-0048,Bluewave Logistics,57,115.36,6575.52
+PO-0049,Cedar Office Systems,75,137.72,10329.0
+PO-0050,Vertex Packaging,4,12.85,51.4
+PO-0051,Northstar Supplies,8,43.21,345.68
+PO-0052,Northstar Supplies,53,26.07,1381.71
+PO-0053,Bluewave Logistics,52,109.01,5668.52
+PO-0054,Cedar Office Systems,17,126.37,2148.29
+PO-0055,Vertex Packaging,53,158.91,8422.23
+PO-0056,Northstar Supplies,23,154.92,3563.16
+PO-0057,Apex Components,26,100.55,2614.3
+PO-0058,Bluewave Logistics,21,233.53,4904.13
+PO-0059,Cedar Office Systems,74,205.16,15181.84
+PO-0060,Vertex Packaging,42,173.27,7277.34
+PO-0061,Northstar Supplies,13,221.8,2883.4
+PO-0062,Apex Components,51,18.43,939.93
+PO-0063,Bluewave Logistics,41,224.68,9211.88
+PO-0064,Bluewave Logistics,46,141.17,6493.82
+PO-0065,Vertex Packaging,32,235.34,7530.88
+PO-0066,Northstar Supplies,6,187.11,1122.66
+PO-0067,Apex Components,53,51.85,2748.05
+PO-0068,Bluewave Logistics,33,13.25,437.25
+PO-0069,Cedar Office Systems,14,210.01,2940.14
+PO-0070,Vertex Packaging,74,38.72,2865.28
+PO-0071,Northstar Supplies,21,179.66,3772.86
+PO-0072,Apex Components,17,41.84,711.28
+PO-0073,Bluewave Logistics,39,95.79,3735.81
+PO-0074,Cedar Office Systems,45,147.63,6643.35
+PO-0075,Vertex Packaging,71,80.67,5727.57
+PO-0076,Vertex Packaging,53,80.73,4278.69
+PO-0077,Apex Components,54,240.07,12963.78
+PO-0078,Bluewave Logistics,19,114.75,2180.25
+PO-0079,Cedar Office Systems,60,127.56,7653.6
+PO-0080,Vertex Packaging,9,165.53,1489.77
+PO-0081,Northstar Supplies,53,86.68,4594.04
+PO-0082,Apex Components,71,198.39,14085.69
+PO-0083,Bluewave Logistics,31,232.73,7214.63
+PO-0084,Cedar Office Systems,55,88.98,4893.9
+PO-0085,Vertex Packaging,37,10.77,398.49
+PO-0086,Northstar Supplies,18,141.44,2545.92
+PO-0087,Apex Components,34,103.44,3516.96
+PO-0088,Apex Components,49,223.76,10964.24
+PO-0089,Cedar Office Systems,70,203.59,14251.3
+PO-0090,Vertex Packaging,23,228.76,5261.48
+PO-0091,Northstar Supplies,10,18.16,181.6
+PO-0092,Apex Components,37,147.53,5458.61
+PO-0093,Bluewave Logistics,40,237.73,9509.2
+PO-0094,Cedar Office Systems,53,219.25,11620.25
+PO-0095,Vertex Packaging,38,171.08,6501.04
+PO-0096,Northstar Supplies,38,57.54,2186.52
+PO-0097,Apex Components,68,197.64,13439.52
+PO-0098,Bluewave Logistics,52,135.24,7032.48
+PO-0099,Cedar Office Systems,66,17.1,1128.6
+PO-0100,Cedar Office Systems,30,115.06,3451.8
+PO-0101,Northstar Supplies,15,226.95,3404.25
+PO-0102,Apex Components,29,55.69,1615.01
+PO-0103,Bluewave Logistics,76,80.55,6121.8
+PO-0104,Cedar Office Systems,6,119.2,715.2
+PO-0105,Vertex Packaging,77,185.06,14249.62
+PO-0106,Northstar Supplies,25,86.79,2169.75
+PO-0107,Apex Components,61,54.8,3342.8
+PO-0108,Bluewave Logistics,19,205.11,3897.09
+PO-0109,Cedar Office Systems,53,158.58,8404.74
+PO-0110,Vertex Packaging,12,129.86,1558.32
+PO-0111,Northstar Supplies,20,209.24,4184.8
+PO-0112,Northstar Supplies,27,170.06,4591.62
+PO-0113,Bluewave Logistics,74,84.41,6246.34
+PO-0114,Cedar Office Systems,67,188.45,12626.15
+PO-0115,Vertex Packaging,38,184.34,7004.92
+PO-0116,Northstar Supplies,43,194.31,8355.33
+PO-0117,Apex Components,23,153.86,3538.78
+PO-0118,Bluewave Logistics,31,214.37,6645.47
+PO-0119,Cedar Office Systems,8,228.96,1831.68
+PO-0120,Vertex Packaging,12,76.13,913.56
+PO-0121,Northstar Supplies,75,52.3,3922.5
+PO-0122,Apex Components,59,245.43,14480.37
+PO-0123,Bluewave Logistics,72,20.05,1443.6
+PO-0124,Bluewave Logistics,46,104.54,4808.84
+PO-0125,Vertex Packaging,55,174.4,9592.0
+PO-0126,Northstar Supplies,52,89.28,4642.56
+PO-0127,Apex Components,37,108.51,4014.87
+PO-0128,Bluewave Logistics,76,52.87,4018.12
+PO-0129,Cedar Office Systems,52,234.3,12183.6
+PO-0130,Vertex Packaging,65,182.45,11859.25
+PO-0131,Northstar Supplies,42,82.42,3461.64
+PO-0132,Apex Components,22,187.68,4128.96
+PO-0133,Bluewave Logistics,54,76.96,4155.84
+PO-0134,Cedar Office Systems,5,128.27,641.35
+PO-0135,Vertex Packaging,20,215.6,4312.0
+PO-0136,Vertex Packaging,17,205.25,3489.25
+PO-0137,Apex Components,59,88.37,5213.83
+PO-0138,Bluewave Logistics,59,218.32,12880.88
+PO-0139,Cedar Office Systems,25,128.71,3217.75
+PO-0140,Vertex Packaging,63,56.57,3563.91
+PO-0141,Northstar Supplies,15,147.27,2209.05
+PO-0142,Apex Components,9,23.68,213.12
+PO-0143,Bluewave Logistics,64,12.95,828.8
+PO-0144,Cedar Office Systems,47,194.9,9160.3
+PO-0145,Vertex Packaging,29,213.0,6177.0
+PO-0146,Northstar Supplies,68,213.41,14511.88
+PO-0147,Apex Components,76,208.28,15829.28
+PO-0148,Apex Components,55,61.27,3369.85
+PO-0149,Cedar Office Systems,76,180.53,13720.28
+PO-0150,Vertex Packaging,59,140.02,8261.18
+PO-0151,Northstar Supplies,14,178.26,2495.64
+PO-0152,Apex Components,40,9.73,389.2
+PO-0153,Bluewave Logistics,37,93.17,3447.29
+PO-0154,Cedar Office Systems,19,224.61,4267.59
+PO-0155,Vertex Packaging,23,95.06,2186.38
+PO-0156,Northstar Supplies,43,89.98,3869.14
+PO-0157,Apex Components,27,233.38,6301.26
+PO-0158,Bluewave Logistics,29,19.69,571.01
+PO-0159,Cedar Office Systems,32,217.21,6950.72
+PO-0160,Cedar Office Systems,34,220.46,7495.64
+PO-0161,Northstar Supplies,78,86.82,6771.96
+PO-0162,Apex Components,7,18.28,127.96
+PO-0163,Bluewave Logistics,77,93.79,7221.83
+PO-0164,Cedar Office Systems,28,51.15,1432.2
+PO-0165,Vertex Packaging,27,13.49,364.23
+PO-0166,Northstar Supplies,78,64.16,5004.48
+PO-0167,Apex Components,59,129.35,7631.65
+PO-0168,Bluewave Logistics,54,151.97,8206.38
+PO-0169,Cedar Office Systems,59,94.03,5547.77
+PO-0170,Vertex Packaging,4,132.3,529.2
+PO-0171,Northstar Supplies,75,84.97,6372.75
+PO-0172,Northstar Supplies,10,136.16,1361.6
+PO-0173,Bluewave Logistics,48,137.87,6617.76
+PO-0174,Cedar Office Systems,39,46.6,1817.4
+PO-0175,Vertex Packaging,67,209.11,14010.37
+PO-0176,Northstar Supplies,47,60.25,2831.75
+PO-0177,Apex Components,26,83.05,2159.3
+PO-0178,Bluewave Logistics,40,55.93,2237.2
+PO-0179,Cedar Office Systems,9,105.7,951.3
+PO-0180,Vertex Packaging,75,10.62,796.5
