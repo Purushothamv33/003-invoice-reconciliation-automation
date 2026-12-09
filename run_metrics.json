@@ -1,0 +1,8 @@
+{
+  "invoice_count": 180,
+  "matched_count": 106,
+  "exception_count": 74,
+  "invoice_value": 995539.48,
+  "absolute_amount_variance": 86116.68,
+  "potential_duplicates": 14
+}
